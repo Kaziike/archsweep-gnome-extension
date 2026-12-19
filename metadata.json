@@ -1,0 +1,18 @@
+{
+  "uuid": "archsweep@archsweep.org",
+  "name": "ArchSweep",
+  "description": "Arch Linux system cleaner, RAM/Swap/ZRAM monitor & quick optimizer",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.archsweep",
+  "version": 1,
+  "version-name": "0.1.0",
+  "url": "https://github.com/Kaziike/archsweep-gnome-extension"
+}

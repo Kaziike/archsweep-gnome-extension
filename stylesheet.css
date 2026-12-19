@@ -1,0 +1,420 @@
+/* ArchSweep GNOME Shell Extension — PC Manager Layout × Native GNOME Shell Theme
+ * Intentionally avoids overriding .popup-menu-boxpointer / .popup-menu-content / .panel-button
+ * so GNOME Shell renders native dark/light/high-contrast surfaces, shadows, borders, and accent color.
+ */
+
+/* Top Bar Indicator */
+.archsweep-panel-box {
+    spacing: 5px;
+}
+
+.archsweep-panel-icon {
+    icon-size: 16px;
+}
+
+.archsweep-panel-label {
+    font-size: 0.92em;
+    font-feature-settings: "tnum";
+}
+
+.archsweep-panel-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 99px;
+    background-color: #ff7800;
+}
+
+.archsweep-high-usage {
+    color: #ff7800;
+}
+
+.archsweep-critical-usage {
+    color: #f66151;
+}
+
+/* Main Popover Shell Container (PC Manager compact vertical frame) */
+.archsweep-shell {
+    width: 452px;
+    padding: 4px 6px 6px 6px;
+    spacing: 6px;
+}
+
+/* Top Header Bar */
+.archsweep-topbar {
+    padding: 4px 6px 2px 8px;
+    spacing: 8px;
+}
+
+.archsweep-brand-icon {
+    icon-size: 18px;
+    color: -st-accent-color;
+}
+
+.archsweep-brand-title {
+    font-size: 1.02em;
+    font-weight: 700;
+}
+
+.archsweep-icon-btn {
+    border-radius: 99px;
+    padding: 6px;
+    min-height: 0;
+}
+
+.archsweep-icon-btn StIcon {
+    icon-size: 14px;
+}
+
+/* Split Body: Left Icon Rail + Right Content Stage */
+.archsweep-body {
+    spacing: 8px;
+    height: 492px;
+}
+
+/* Left Vertical Navigation Rail */
+.archsweep-rail {
+    width: 66px;
+    spacing: 4px;
+    padding: 2px 0;
+}
+
+.archsweep-nav-btn {
+    border-radius: 10px;
+    padding: 7px 2px;
+    background-color: transparent;
+    transition-duration: 120ms;
+}
+
+.archsweep-nav-btn:hover {
+    background-color: rgba(128, 128, 128, 0.14);
+}
+
+.archsweep-nav-btn.active {
+    background-color: rgba(128, 128, 128, 0.18);
+}
+
+.archsweep-nav-btn-row {
+    spacing: 4px;
+}
+
+.archsweep-nav-indicator {
+    width: 3px;
+    height: 22px;
+    border-radius: 99px;
+    background-color: transparent;
+}
+
+.archsweep-nav-btn.active .archsweep-nav-indicator {
+    background-color: -st-accent-color;
+}
+
+.archsweep-nav-content {
+    spacing: 3px;
+}
+
+.archsweep-nav-icon {
+    icon-size: 17px;
+    opacity: 0.78;
+}
+
+.archsweep-nav-btn.active .archsweep-nav-icon {
+    color: -st-accent-color;
+    opacity: 1;
+}
+
+.archsweep-nav-label {
+    font-size: 0.74em;
+    font-weight: 500;
+    opacity: 0.78;
+}
+
+.archsweep-nav-btn.active .archsweep-nav-label {
+    color: -st-accent-color;
+    font-weight: 700;
+    opacity: 1;
+}
+
+/* Right Content Stage */
+.archsweep-stage-frame {
+    background-color: rgba(128, 128, 128, 0.06);
+    border-radius: 14px;
+    padding: 10px;
+}
+
+.archsweep-scroll {
+    width: 356px;
+}
+
+.archsweep-page {
+    spacing: 10px;
+    padding-right: 4px;
+}
+
+.archsweep-page-title {
+    font-size: 1.2em;
+    font-weight: 700;
+    padding: 0 2px 2px 2px;
+}
+
+/* Native Grouped Cards */
+.archsweep-card {
+    background-color: rgba(128, 128, 128, 0.11);
+    border-radius: 12px;
+    padding: 12px;
+    spacing: 10px;
+}
+
+.archsweep-tile-btn {
+    background-color: rgba(128, 128, 128, 0.11);
+    border-radius: 12px;
+    padding: 11px 12px;
+    text-align: left;
+    transition-duration: 120ms;
+}
+
+.archsweep-tile-btn:hover {
+    background-color: rgba(128, 128, 128, 0.19);
+}
+
+.archsweep-row-btn {
+    background-color: rgba(128, 128, 128, 0.11);
+    border-radius: 12px;
+    padding: 11px 12px;
+    text-align: left;
+    transition-duration: 120ms;
+}
+
+.archsweep-row-btn:hover {
+    background-color: rgba(128, 128, 128, 0.19);
+}
+
+.archsweep-card-header {
+    spacing: 8px;
+}
+
+.archsweep-card-icon {
+    icon-size: 18px;
+}
+
+.archsweep-card-title {
+    font-size: 0.98em;
+    font-weight: 700;
+}
+
+.archsweep-card-subtitle {
+    font-size: 0.82em;
+    opacity: 0.72;
+}
+
+.archsweep-accent-text {
+    color: -st-accent-color;
+    font-weight: 600;
+    font-size: 0.84em;
+    font-feature-settings: "tnum";
+}
+
+/* Home Hero Card: Vertical Pill Meters (Signature PC Manager layout) */
+.archsweep-meters-row {
+    spacing: 12px;
+    padding: 2px 0;
+}
+
+.archsweep-meter-col {
+    spacing: 10px;
+}
+
+.archsweep-vtrack {
+    width: 6px;
+    height: 38px;
+    border-radius: 99px;
+    background-color: rgba(128, 128, 128, 0.24);
+}
+
+.archsweep-vfill {
+    width: 6px;
+    border-radius: 99px;
+    background-color: -st-accent-color;
+}
+
+.archsweep-meter-big {
+    font-size: 1.18em;
+    font-weight: 700;
+    font-feature-settings: "tnum";
+}
+
+.archsweep-meter-caption {
+    font-size: 0.78em;
+    opacity: 0.7;
+}
+
+/* Primary Accent Boost / Action Button */
+.archsweep-primary-btn {
+    border-radius: 10px;
+    padding: 8px 14px;
+    font-weight: 700;
+    font-size: 0.94em;
+    background-color: -st-accent-color;
+    color: -st-accent-fg-color;
+    transition-duration: 120ms;
+}
+
+.archsweep-primary-btn:hover {
+    background-color: st-lighten(-st-accent-color, 5%);
+}
+
+.archsweep-primary-btn:active {
+    background-color: st-darken(-st-accent-color, 5%);
+}
+
+.archsweep-compact-primary-btn {
+    border-radius: 8px;
+    padding: 5px 12px;
+    font-weight: 600;
+    font-size: 0.84em;
+    background-color: -st-accent-color;
+    color: -st-accent-fg-color;
+}
+
+.archsweep-compact-primary-btn:hover {
+    background-color: st-lighten(-st-accent-color, 5%);
+}
+
+.archsweep-secondary-btn {
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 0.82em;
+    font-weight: 600;
+}
+
+.archsweep-danger-btn {
+    border-radius: 8px;
+    padding: 4px 9px;
+    font-size: 0.8em;
+    font-weight: 600;
+    background-color: rgba(224, 27, 36, 0.18);
+    color: #f66151;
+}
+
+.archsweep-danger-btn:hover {
+    background-color: rgba(224, 27, 36, 0.30);
+}
+
+/* 2x2 Home Tiles */
+.archsweep-tiles-row {
+    spacing: 8px;
+}
+
+.archsweep-tile-inner {
+    spacing: 8px;
+}
+
+.archsweep-tile-title {
+    font-size: 0.92em;
+    font-weight: 700;
+}
+
+.archsweep-tile-sub {
+    font-size: 0.76em;
+    opacity: 0.68;
+}
+
+/* Horizontal Storage & RAM Bars */
+.archsweep-hbar-track {
+    width: 312px;
+    height: 6px;
+    border-radius: 99px;
+    background-color: rgba(128, 128, 128, 0.24);
+}
+
+.archsweep-hbar-fill {
+    height: 6px;
+    border-radius: 99px;
+    background-color: -st-accent-color;
+}
+
+.archsweep-disk-track {
+    width: 332px;
+    height: 6px;
+    border-radius: 99px;
+    background-color: rgba(128, 128, 128, 0.24);
+}
+
+.archsweep-disk-fill {
+    height: 6px;
+    border-radius: 99px;
+    background-color: -st-accent-color;
+}
+
+.archsweep-bar-warning {
+    background-color: #e5a50a;
+}
+
+.archsweep-bar-critical {
+    background-color: #e01b24;
+}
+
+/* Drill-down Sub-views */
+.archsweep-sub-header {
+    spacing: 8px;
+    padding-bottom: 2px;
+}
+
+.archsweep-list-card {
+    background-color: rgba(128, 128, 128, 0.10);
+    border-radius: 10px;
+    padding: 8px 10px;
+    spacing: 4px;
+}
+
+.archsweep-item-title {
+    font-size: 0.88em;
+    font-weight: 600;
+}
+
+.archsweep-item-path {
+    font-size: 0.75em;
+    opacity: 0.66;
+}
+
+.archsweep-badge {
+    font-size: 0.72em;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 6px;
+    background-color: rgba(128, 128, 128, 0.20);
+}
+
+.archsweep-badge-accent {
+    background-color: st-transparentize(-st-accent-color, 0.78);
+    color: -st-accent-color;
+}
+
+.archsweep-badge-warn {
+    background-color: rgba(229, 165, 10, 0.22);
+    color: #e5a50a;
+}
+
+.archsweep-size-label {
+    font-size: 0.84em;
+    font-weight: 700;
+    font-feature-settings: "tnum";
+    color: -st-accent-color;
+}
+
+.archsweep-chevron {
+    icon-size: 14px;
+    opacity: 0.6;
+}
+
+.archsweep-footer {
+    font-size: 0.78em;
+    opacity: 0.68;
+    padding-top: 2px;
+}
+
+.archsweep-status-banner {
+    font-size: 0.8em;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background-color: rgba(128, 128, 128, 0.14);
+}

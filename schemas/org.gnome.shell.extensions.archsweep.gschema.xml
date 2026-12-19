@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.archsweep" path="/org/gnome/shell/extensions/archsweep/">
+    <key name="refresh-interval" type="i">
+      <range min="1" max="60"/>
+      <default>3</default>
+      <summary>Refresh interval in seconds</summary>
+      <description>How often ArchSweep polls memory stats from the CLI backend.</description>
+    </key>
+    <key name="panel-position" type="s">
+      <choices>
+        <choice value="left"/>
+        <choice value="center"/>
+        <choice value="right"/>
+      </choices>
+      <default>'right'</default>
+      <summary>Top Bar panel box</summary>
+      <description>Where to place the ArchSweep indicator on the GNOME Top Bar.</description>
+    </key>
+    <key name="show-icon" type="b">
+      <default>true</default>
+      <summary>Show ArchSweep icon in Top Bar</summary>
+    </key>
+    <key name="show-ram" type="b">
+      <default>true</default>
+      <summary>Show RAM percentage in Top Bar</summary>
+    </key>
+    <key name="show-swap" type="b">
+      <default>false</default>
+      <summary>Show Swap percentage in Top Bar</summary>
+    </key>
+    <key name="ram-warning-threshold" type="i">
+      <range min="50" max="99"/>
+      <default>85</default>
+      <summary>RAM warning threshold (%)</summary>
+    </key>
+    <key name="junk-warning-mb" type="i">
+      <range min="256" max="20480"/>
+      <default>2048</default>
+      <summary>Reclaimable junk warning threshold (MiB)</summary>
+    </key>
+  </schema>
+</schemalist>

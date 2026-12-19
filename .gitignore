@@ -1,0 +1,15 @@
+# Compiled GSettings schemas
+schemas/gschemas.compiled
+
+# Extension packages / archives
+*.zip
+*.tar.gz
+*.shell-extension.zip
+
+# Editor & OS files
+*~
+*.swp
+*.swo
+.DS_Store
+.vscode/
+.idea/
